@@ -1,7 +1,7 @@
 package com.algaworks.algasensors.temperature.processing;
 
-import com.fasterxml.uuid.Generators;
-import com.fasterxml.uuid.impl.TimeBasedEpochRandomGenerator;
+import com.algaworks.algasensors.temperature.processing.common.IdGenerator;
+import com.algaworks.algasensors.temperature.processing.common.UUIDv7Utils;
 import org.junit.jupiter.api.Test;
 
 import java.time.OffsetDateTime;
